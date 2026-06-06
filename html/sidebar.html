@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+  <html lang="en">
+      <head>
+ <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="style.css">
+<link rel="stylesheet" type="text/image" href="style.image">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+
+     <!-- https://www.w3schools.com/w3css/tryit.asp?filename=tryw3css_sidebar_left_right&stacked=h -->
+  
+</head>
+<body>
+   <div id="sidebar">
+    <div class="w3-sidebar w3-bar-block w3-card w3-animate-left" style="display:none;left:0;" id="leftMenu">
+  <button onclick="closeLeftMenu()" class="button w3-large">Close &times;</button>
+   <!-- https://www.w3schools.com/howto/howto_js_search_menu.asp -->
+  <input type="text" id="mySearch" onkeyup="Function()" placeholder="Search.." title="Type in a category">
+ <ul id="myMenu">
+   <div class="h"><h1>SAHAM</h1></div>
+  
+       <!-- 🎆♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️SAHAM' ♥️♥️♥️♥️♥️♥️♥️♥️-->
+     <li><a href="https://akses.ksei.co.id/login" class="button">akses.ksei</a></li>
+       <li><a href="https://www.idx.co.id/id/data-pasar/data-saham/daftar-saham-marjin/" class="button">Saham Marjin dan Short Selling</a> </li>
+  <li><a href="https://id.tradingview.com/markets/futures/quotes-all/" class="button">pasar berjangka</a></li>
+  <li><a href="https://neobdm.tech/accounts/login/?next=/payments/pending/" class="button">Neo bdm</a></li>
+  <li>  <a href="https://id.tradingview.com/markets/stocks-usa/sectorandindustry-sector/" class="button">sector & industri AS</a></li>
+  <li> <a href="https://id.tradingview.com/markets/stocks-indonesia/sectorandindustry-sector/" class="button">sektor & industri Indonesia</a></li>
+  <li> <a href="https://sahamidx.com/?view=Stock.Cash.Dividend&path=Stock" class="button">jadwal deviden</a></li>
+  <li><a href="https://m.id.investing.com/equities/" class="button">saham dunia</a></li>
+  <li> <a href="https://www.tradingview.com/screener" class="button">secreener</a></li>
+  <li><a href="https://id.tradingview.com/heatmap/stock" class="button">Nasidaq composite</a></li>
+  <li> <a href="https://id.tradingview.com/markets/stocks-indonesia/earnings/" class="button">kalender pendapatan</a></li>
+  <li><a href="https://id.tradingeconomics.com/commodities" class="button">comodities</a></li>
+  <li><a href="https://www.minerba.esdm.go.id/harga_acuan        " class="button">comodities Indonesia</a></li>
+  <li><a href="https://id.tradingeconomics.com/singapore/stock-market" class="button">index Singapura</a></li>
+  <li><a href="https://www.aseanexchanges.org/" class="button">Asean exchange</a></li>
+  <li><a href="https://www.slickcharts.com/symbol/QQQ/holdings" class="button">QQQ</a></li>
+   <li><a href="https://www.slickcharts.com/sp500/performance" class="button">saham S&P500</a></li>
+ <li><a href="https://www.slickcharts.com/dowjones" class="button">saham dowjones</a></li>
+ <li><a href="https://www.slickcharts.com/blackrock" class="button">saham blackrok</a></li>
+ <li><a href="https://www.slickcharts.com/berkshire-hathaway" class="button">berkshire-hathaway</a></li>
+  <li><a href="https://www.slickcharts.com/etf" class="button">ETF</a></li>
+    <div class="h"><h1>FOREX</h1></div>
+        <!-- 🎆♥️♥️♥️♥️♥️♥️♥️♥️♥️forex ♥️♥️♥️♥️♥️♥️♥️♥️♥️-->
+  <li><a href="https://marketmilk.babypips.com/" class="button">kekuatan pasar forex</a> </li>
+  
+  <li><a href="https://www.babypips.com/tools/forex-market-hours" class="button">jam pasar forex</a></li>
+  <li><a href="https://www.icdx.co.id/membership/members-of-icdx?category=otc-trader" class="button">icdx</a> </li>
+   <li><a href="https://www.nasdaq.com/market-activity/quotes/nasdaq-sector-indices" class="button">jam pasar forex</a></li>
+     <div class="h"><h1>CRYPTO</h1></div>
+       <!-- 🎆♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️crypto' ♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️-->
+       <li><a href="https://www.coinglass.com/id/spot" class="w3-bar-item  w3-button">koin aliran uang</a></li>
+       <li><a href="https://www.coingecko.com/en/new-cryptocurrencies" class="w3-bar-item  w3-button">koin Baru</a></li>
+       <li><a href="https://www.coinglass.com/pro/i/RsiHeatMap" class="button">RSI Heat Map</a></li>
+  <li><a href="https://id.tradingeconomics.com/singapore/stock-market" class="w3-bar-item  w3-button">penyaringan crypto</a></li>
+  <li><a href="https://chainspect.app/dashboard?range=30d" class="w3-bar-item  w3-button">fundamental crypto</a></li>
+   <li><a href="https://chainbroker.io/projects/list/?tags=binance-launchpool" class="w3-bar-item  w3-button">koin baru</a></li>
+   <li><a href="https://xbanking.org/" class="w3-bar-item  w3-button">staking crypto</a></li>
+   <li><a href="https://airdrops.io/" class="w3-bar-item  w3-button">airdrop</a></li>
+   <li><a href="https://token.unlocks.app/" class="w3-bar-item  w3-button">token unlock</a></li>
+   <li><a href="https://id.tradingview.com/forex-screener/" class="button">forex screener</a></li>
+   <li><a href="https://www.dash.org/download/#web" class="button">daftar wallet kripto</a></li>
+   <li><a href="https://pixelfed.social/alexmunte01" class="button">pixel</a></li>
+   <li><a href="https://steemit.com/@exo0/posts" class="button">steemit</a></li>
+   <li><a href="https://onboarding.lens.xyz/explore" class="button">lenz</a></li>
+   <li><a href="https://odysee.com" class="button">odysee</a></li>
+    <li><a href="https://mastodon.social/@Alexmunte" class="button">mastodon</a></li>
+   </ul>
+</div>
+
+
+
+
+
+<div class="w3-sidebar w3-bar-block w3-card w3-animate-right" style="display:none;right:0;" id="rightMenu">
+ <button onclick="closeRightMenu()" class="button w3-large">Close &times;</button>
+  <!-- https://www.w3schools.com/howto/howto_js_search_menu.asp -->
+  <input type="text" id="mySearch" onkeyup="myFunction()" placeholder="Search.." title="Type in a category">
+ <ul id="myMenu">
+       <div class="h"><h1>FOREX</h1></div>
+    <li><a href="mata.html" class="button"> 💹💹💹💹</a></li>
+    <li><a href="pantauforex.html" class="button">pantau fx </a></li>
+    <li><a href="indexcoin.html" class="button">index crypto</a></li>
+    <li><a href="pantau.html" class="button">saham😍</a></li>
+    <li><a href="link.html" class="button">link</a></li>
+    <li><a href="index.html" class="button">index 🇮🇩</a></li>
+    <li><a href="pantaucrypto.html" class="button">pantau koin </a></li>
+    <li><a href="indexworld.html" class="button">Index 🌏</a></li>
+    <li><a href="indexas.html" class="button">index🇺🇸</a></li>
+    <li><a href="dji.html" class="button">index dow jones🇺🇸</a></li>
+    <li><a href="comodity.html" class="button">comodity🇺🇸</a></li>
+    <li><a href="comodity4.html" class="button">comodity 4</a></li>
+    <li><a href="nasdaq.html" class="button">saham NDQ</a></li>
+    <li><a href="sahamas.html" class="button">saham NASDAQ</a></li>
+    <li><a href="eurw.html">eur W </a></li>
+     <!-- ❤️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️FOREX♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️ -->
+     <div class="sidenav">
+  <button class="dropdown-btn">week
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-container">
+    
+    <li><a href="eurw.html" class="button">eur W </a></li>
+    <a href="audw.html"class="button">aud W </a>
+    <a href="usdw.html" class="button">usd W</a>
+    <a href="gbpw.html"class="button">gbp W</a>
+    <a href="nzdw.html"class="button">nzd W</a>
+    <a href="chfw.html"class="button">chf W</a>
+    <a href="cadw.html"class="button">cad W</a>
+    <a href="jpyw.html"class="button">jpy W</a>
+  </div>
+  </div>
+  <div class="sidenav">
+  <button class="dropdown-btn">day
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-container">
+    <a href="fxeur.html"class="button">eur d</a>
+    <a href="fxaud.html"class="button">aud d </a>
+    <a href="fxusd.html"class="button">usd d</a>
+    <a href="fxgbp.html"class="button">gbp d</a>
+    <a href="fxnzd.html"class="button">nzd d</a>
+    <a href="fxchf.html"class="button">chf d</a>
+    <a href="fxcad.html"class="button">cad d</a>
+    <a href="fxjpy.html"class="button">jpy d</a>
+  </div>
+  </div>
+  <div class="sidenav">
+  <button class="dropdown-btn">4 jam
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-container">
+    <a href="eur4.html"class="button">eur 4</a>
+    <a href="aud4.html"class="button">aud 4</a>
+    <a href="usd4.html"class="button">usd 4</a>
+    <a href="gbp4.html"class="button">gbp 4</a>
+    <a href="nzd4.html"class="button">nzd 4</a>
+    <a href="chf4.html"class="button">chf 4</a>
+    <a href="cad4.html"class="button">cad 4</a>
+    <a href="jpy4.html"class="button">jpy 4</a>
+  </div>
+  </div>
+  <div class="sidenav">
+  <button class="dropdown-btn">1 jam
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-container">
+    <a href="eur1.html"class="button">eur 1</a>
+    <a href="aud1.html"class="button">aud 1</a>
+    <a href="usd1.html"class="button">usd 1</a>
+    <a href="gbp1.html"class="button">gbp 1</a>
+    <a href="nzd1.html"class="button">nzd 1</a>
+    <a href="chf1.html"class="button">chf 1</a>
+    <a href="cad1.html"class="button">cad 1</a>
+    <a href="jpy1.html"class="button">jpy 1</a>
+  </div>
+  </div>()
+  
+  
+   <li><a href="logam.html" class="button">logam</a></li>
+
+   
+   <li><a href="XAG.html" class="button">XAG/XAU</a></li>
+   <li><a href="eksotikaud.html" class="button">ekx</a></li>
+   <li><a href="fxmayor.html" class="button>">mayor</a></li>
+   <li><a href="IRP.html" class="button">IRP</a></li>
+   <li><a href="https://id.tradingview.com/markets/currencies/indices-all/" class="button">currency index</a></li>
+   <li><a href="https://id.tradingview.com/markets/stocks-indonesia/sectorandindustry-sector/" class="button">sektor Indonesia</a></li>
+   <li> <a href="https://id.tradingview.com/markets/" class="button">pasar</a></li>
+     <div class="h"><h1>SAHAM</h1></div>
+    <!-- ❤️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️SAHAM' -->
+      <div class="sidenav">
+  <button class="dropdown-btn">saham 🇮🇩
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-container">
+    <a href="Infobank.html">info bank</a>
+    <a href="sahamkonglo.html">saham konglo</a>
+    <a href="trans.html">transportasi</a>  
+    <a href="deviden.html">idxdev</a>
+    <a href="Lq45.html">LQ45</a>
+    <a href="idxbasic.html">IDXbasic</a>
+    <a href="margin1.html">margin1 saham</a>
+    <a href="margin.html">margin saham</a>
+     <a href="index30.html">LQ30</a>
+    <a href="idxv30.html">IDXv30</a>
+    <a href="idxcyclic.html">idxcyclic</a>
+    <a href="idxenergi.html">IDXenergi</a>
+    <a href="properti.html.html">properti</a>
+    <a href="cpo.html">cpo</a>
+    <a href="kompas100.html">kompas100</a>
+    <a href="Nikel.html">NIKEL</a>
+  </div>
+ </div>
+   
+    <li><a href="djusen.html" class="button">djusen</a></li>
+    
+   <li><a href="pantau1.html" class="button">pantau US</a></li>
+   <li><a href="https://sahamee.com/stock-screener" class="button">sreener</a></li>
+    
+   <!-- ♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️index Indonesia ♥️♥️♥️♥️♥️♥️♥️-->
+   
+   <li><a href="grade.html" class="button">grade</a></li>
+   
+   <li><a href="tran.html" class="button">transportasi as</a></li>
+   
+   
+   <li><a href="https://www.idx.co.id/id/perusahaan-tercatat/daftar-efek-pemantauan-khusus" class="button">pemantauan kusus</a></li>
+   <li> <a href="ndqritel.html" class="button">ritel</a></li>
+   <li> <a href="NG1.html" class="button">NG1</a></li>
+   <li> <a href="NCF1.html" class="button">BATU BARA</a></li>
+  <!-- ♥️saham US ♥️ -->
+  
+  <li><a href="semikonduktor.html" class="button">semikonduktor/chip ai</a></li>
+  <li><a href="osx.html" class="button">saham jasa minyak dan gas</a></li>
+  <li><a href="oil.html" class="button">saham oil</a></li>
+   <li><a href="sse.html" class="button">idx SSE</a></li>
+   
+ 
+   <li><a href="insr.html" class="button">insr</a></li>
+   <li><a href="ndqteknologi.html" class="button">teknologi</a></li>
+   
+   <li><a href="https://app.koyfin.com/home" class="button">koyfin</a></li>
+   <li><a href="https://id.investing.com/indices/msci-indonesia-chart" class="button">msci Indonesia</a></li>
+   <div class="h"><h1>CRYPTO</h1></div>
+    <!-- ❤️ ♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️CRYPTO♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️ -->
+      
+  <div class="sidenav">
+  <button class="dropdown-btn">exchange
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-container">
+    <a href="sekuritas.html">sekuritas bnb</a>
+    <a href="bybit.html">bybit</a>
+    <a href="bnb.html">BNB</a>
+    <a href="gbp4.html">gbp 4</a>
+    <a href="nzd4.html">nzd 4</a>
+    <a href="chf4.html">chf 4</a>
+    <a href="cad4.html">cad 4</a>
+    <a href="jpy4.html">jpy 4</a>
+  </div>
+  </div>
+    <li><a href="" class="w3-bar-item  w3-button"></a></li>
+    <li><a href="dex.html" class="button">dex</a></li>
+  <li> <a href="https://id.tradingview.com/markets/cryptocurrencies/prices-most-traded"class="button">pasar crypto</a></li>
+   <li><a href="marketcap.html" class="button">marketcap</a></li>
+   <li><a href="acak.html" class="button">acak</a></li>
+   <li><a href="defi.html" class="button">DEFI</a></li>
+   <li><a href="aidandatabesar.html" class="button">AI & BIG DATA</a></li>
+   <li><a href="total50.html" class="button">TOTAL 50</a></li>
+   <li><a href="stabelcoin.html" class="button">stabelcoin</a></li>
+   <li><a href="xrp.html" class="button">xrp</a></li>
+   <li><a href="https://www.coingecko.com/id/categories" class="button">categories crypto</a></li>
+   <li><a href="https://www.coingecko.com/id/watchlists" class="button">watchlists</a></li>
+   <li><a href="https://blockchair.com/id/tools/halving-countdown" class="button">halving</a></li>
+   <li><a href="https://coinscapture.com/exchanges" class="button">bursa crypto</a></li>
+   <li><a href="https://coinmarketcap.com/id/etf/" class="button">ETF coin</a></li>
+        </ul>
+</div>
+ 
+ 
+<nav class="teal">
+  <button class="w3-button w3-teal w3-xlarge w3-left" onclick="openLeftMenu()">&#9776;</button>
+  <button class="w3-button w3-teal w3-xlarge w3-right" onclick="openRightMenu()">&#9776;</button>
+  <div class="tengah">
+    <!--<h1>My Page</h1>-->
+    <h1><a href="sidebar.html">EXO</a></h1>
+  </div>
+</nav>
+</div>
+     <script src="script.js"></script>
+   <script>
+     
+     
+     
+     
+     
+     
+     
+    
+   </script>
+     
+</body>
+</html>

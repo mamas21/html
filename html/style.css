@@ -1,0 +1,388 @@
+
+    
+
+ 
+  body {
+  background-color: #000000;
+}
+  /* <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css"> */
+
+      
+               /*navbar*/
+/* .teal{
+       hight:30px;
+      }*/
+    /*  
+      .sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #660000;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+
+
+ */ 
+
+
+      
+      
+      
+      
+      
+      .tengah{
+        text-align: center;
+       background-color: #0080ff;
+        }
+        
+ #sidebar {
+        position: fixed;
+        top: 0;
+        
+        left: 0;
+        width: 100%;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+        animation: float 0.2s ease-in-out;
+        }
+        
+    
+      /*  
+   
+   @media screen and (max-width: 968px) {
+      color:#0000ff;
+      width: 100%;
+      float: none;
+    hight: 30px;
+      margin-bottom: 10px;
+  } 
+  */
+  /*    .bd-placeholder-img {
+        font-size: 1.125rem;
+        text-anchor: middle;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        user-select: none;
+      }
+
+      @media (min-width: 1068px) {
+        .bd-placeholder-img-lg {
+          font-size: 3.5rem;
+        }
+      }
+
+      .b-example-divider {
+        height: 3rem;
+        background-color: rgba(0, 0, 0, .1);
+        border: solid rgba(0, 0, 0, .15);
+        border-width: 1px 0;
+        box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
+      }
+
+      .b-example-vr {
+        flex-shrink: 0;
+        width: 1.5rem;
+        height: 100vh;
+      }
+
+      .bi {
+        vertical-align: -.125em;
+        fill: currentColor;
+      }
+
+      .nav-scroller {
+        position: relative;
+        z-index: 2;
+        height: 2.75rem;
+        overflow-y: hidden;
+      }
+
+      .nav-scroller .nav {
+        display: flex;
+        flex-wrap: nowrap;
+        padding-bottom: 1rem;
+        margin-top: -1px;
+        overflow-x: auto;
+        text-align: center;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+      }
+  */
+
+.ok{
+        background-color:#292929;
+        text-color: #000000;
+      }
+   
+      .tengah{
+        text-align: center;
+       padding: 20px;
+       background-color: #0080ff;
+        }
+   
+                /*grid-kontainer*/
+           /*     https://www.w3schools.com/css/tryit.asp?filename=trycss_atrule_supports   */
+.grid-container {
+  display: table;
+  padding: 0px;
+}
+
+@supports (display: grid) {
+  .grid-container {
+    display: grid;
+    grid: auto;
+    grid-gap: 0px;
+    padding: 0px;
+    margin-top: 30px;
+  }
+}
+.grid-container > div {
+  margin-top: 26px;
+  text-align: center;
+  padding: 0px 0;
+  font-size: 30px;
+  height: 500px;
+  width: 100%;
+}
+
+      /*WhatsApp*/
+      .fixed-whatsapp {
+  position: fixed;
+  bottom: 50px;
+  right: 2px;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  z-index: 9999;
+  text-align: center;
+}
+
+.fixed-whatsapp:before {
+  content: "";
+  width: 50px;
+  height: 50px;
+  background-color: #00C853;
+  position: absolute;
+  border-radius: 100%;
+  box-shadow: 0 1px 1.5px 0 rgba(0, 0, 0, .12), 0 1px 1px 0 rgba(0, 0, 0, .24);
+  z-index: 1;
+  top: 0;
+  left: 0;
+}
+
+
+.fixed-whatsapp svg {
+  vertical-align: middle;
+  z-index: 2;
+  position: relative;
+}
+.fixed-whatsapp:after {
+  content: "Hai";
+  width: 100px;
+  padding: 5px 10px;
+  position: absolute;
+}
+ 
+
+
+ 
+
+
+.active, .dot:hover {
+background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+
+
+
+/* https://www.w3schools.com/howto/howto_js_search_menu.asp */
+/* Style the search box */
+
+.h h1{
+  
+  color: #ff0000;
+}
+
+#mySearch {
+  width: 100%;
+  font-size: 18px;
+  padding: 11px;
+  border: 1px solid #ddd;
+}
+
+/* Style the navigation menu */
+
+#myMenu {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  background: #0d0d0d; 
+}
+
+/* Style the navigation links  */
+#myMenu li a {
+  padding-left: 15px;
+  margin-top:10px;
+  text-decoration: none;
+  color: #134d00;
+ 
+  display: block;
+}
+
+#myMenu li a:hover {
+  background-color: #eee;
+}
+/* Style the search box */
+
+ nav ul {
+  list-style: none;
+  margin: 0;
+  border: 3px solid green;
+  background-color: hsla(120,100%,50%,0.3);
+  padding: 0;
+}
+
+/* unvisited link */
+a:link {
+  color: #0000ff;
+}
+
+/* visited link */
+a:visited {
+  color: green;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+
+
+button {
+  border: none; 
+  color: #001a00;
+  padding: 12px 30px;
+  
+  text-decoration: none;
+  display: inline-block;
+  font-size: 24px;
+  margin: 1px 1px; 
+  cursor: pointer;
+} 
+
+/* .button1 {background-color: #04AA6D;}  */
+
+span.sticky {
+  position: sticky;
+  top: 0;
+  height: 0px;
+  width: 100%;
+  padding: 5px;
+  text-align: center;
+  background-color: #001a00;
+  padding-block: 80px;
+}
+
+
+
+    
+/* Style the sidenav links and the dropdown button */
+.sidenav a, .dropdown-btn {
+  padding: 6px 4px 6px 6px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #009966;
+  display: block;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+}
+
+/* On mouse-over */
+.sidenav a:hover, .dropdown-btn:hover {
+  color: #f1f1f1;
+}
+
+/* Main content */
+  .main {
+  margin-left: 200px; /* Same as the width of the sidenav */
+  font-size: 20px; /* Increased text to enable scrolling */
+  padding: 0px 10px;
+}
+
+/* Add an active class to the active dropdown button */
+.active {
+  background-color: green;
+  color: white;
+}
+
+/* Kontainer dropdown (tersembunyi secara default). Opsional: tambahkan warna latar belakang yang lebih terang dan padding kiri untuk mengubah desain konten dropdown.*/
+.dropdown-container {
+  display: none;
+  background-color: #000000;
+  padding-left: 8px;
+}
+
+/* Opsional: Beri gaya pada ikon panah ke bawah */
+.fa-caret-down {
+  float: right;
+  padding-right: 8;
+}
+
+/* Some media queries for responsiveness */
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 9px;}
+  .sidenav a {font-size: 14px;}
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="in">
+<head>
+   <!-- https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_filter_table -->
+  <meta charset="UTF-8">
+  <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="style.css">
+<link rel="stylesheet" type="text/image" href="style.image">
+ <style>
+   .grid-container {
+  display: grid;
+  
+  grid-gap: 1px;
+  <!--background-color: #002633;-->
+  padding: 0px;
+  margin-top:40px;
+}
+
+.grid-item {
+grid-template-columns: auto auto auto auto;
+  background-color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+  padding: px 0;
+  font-size: 20px;
+}
+* {
+  box-sizing: border-box;
+}
+
+#myInput {
+  background-image: url('/css/searchicon.png');
+  background-position: 10px 10px;
+  background-repeat: no-repeat;
+  width: 100%;
+  font-size: 16px;
+  padding: 12px 20px 12px 40px;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;
+  display: block;
+}
+#myTable {
+  border-collapse: collapse;
+  width: 100%;
+  border: 1px solid #ddd;
+  font-size: 18px;
+}
+
+#myTable th, #myTable td {
+  text-align: left;
+  padding: 12px;
+}
+
+#myTable tr {
+  border-bottom: 1px solid #ddd;
+}
+
+#myTable tr.header, #myTable tr:hover {
+  background-color: #f1f1f1;
+}
+  </style>
+  <title></title>
+</head>
+<body>
+    <div class="grid-container">
+      <span class="sticky"> <nav class="nav">
+    <ul>
+ <button class="button"><a href="pantau1.html">saham us</a></button>
+ <button class="button"><a href="indexworld.html">index dunia</a></button>
+ <button class="button"><a href="comodity.html">komoditas</a></button>
+ <button class="button"><a href="usdt.html">usdt</a></button>
+ <button class="button"><a href="index.html">composite</a></button>
+ <button class="button"><a href="pantaucrypto.html">pantau koin</a></button>
+ <button class="button"><a href="indexcoin.html">index coin</a></button>
+    </ul>
+  </nav></span>
+    <input type="text" id="myInput" onkeyup="myFunction()" placeholder="Search for names.." title="Type in a name">
+    <table id="myTable">
+  <tr class="header">
+  <div>
+     <tr><div class="grid-item"><td>
+    <a href="djcien.html"></a>
+ </td></div></tr>
+ <tr><div class="grid-item"><td>
+    <a href="djusen.html">sektor energi</a>
+ </td></div></tr>
+ 
+  
+   </table>
+   
+  <script src="script.js"></script>
+    <script>
+     function myFunction() {
+  var input, filter, table, tr, td, i, txtValue;
+  input = document.getElementById("myInput");
+  filter = input.value.toUpperCase();
+  table = document.getElementById("myTable");
+  tr = table.getElementsByTagName("tr");
+  for (i = 0; i < tr.length; i++) {
+    td = tr[i].getElementsByTagName("td")[0];
+    if (td) {
+      txtValue = td.textContent || td.innerText;
+      if (txtValue.toUpperCase().indexOf(filter) > -1) {
+        tr[i].style.display = "";
+      } else {
+        tr[i].style.display = "none";
+      }
+    }       
+  }
+}
+   </script>
+<script>
+   fetch('./slide.html').then(snap=>snap.text()). then (result =>{
+   slide.innerHTML= result;
+      })
+      </script>
+
+         <script>
+         fetch('./sidebar.html').then(snap=>snap.text()). then (result =>{
+   sidebar.innerHTML= result;
+      })
+     </script>
+     
+            <section id="sidebar"></section></body>
+</html> 
