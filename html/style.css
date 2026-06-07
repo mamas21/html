@@ -160,13 +160,12 @@
   .grid-container {
     display: grid;
     grid: auto;
-    grid-gap: 0px;
+    grid-gap: 5px;
     padding: 0px;
     margin-top: 30px;
   }
 }
-.grid-container > div {
-  margin-top: 26px;
+.grid-item	{
   text-align: center;
   padding: 0px 0;
   font-size: 30px;

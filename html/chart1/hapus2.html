@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="in">
+<head>
+ <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="style.css">
+<link rel="stylesheet" type="text/image" href="style.image">
+ <title>Judul halaman</title>
+
+<style>
+table, th, td {
+  border:1px solid black;
+}
+</style>
+
+</head>
+<br>
+<br>
+<body>
+ <h1>NOTE</h1>
+ 
+ 
+ <table style="width:100%">
+
+  <tr>
+    <th>aset</th>
+    <th>beli</th>
+    <th>jual</th>
+  </tr>
+  <tr>
+    <td>LTC/BNB</td>
+    <td>0,198/0,052</br>
+  0,22/0,046</br>
+  0,2254/0,06</br>  </td>
+  <td></td>
+  </tr>
+  <tr>
+    <td>FIL/BNB</td>
+    <td>0,01719/0,61 </br>
+    0.022/0.47</br></td>
+   <td></td>
+  </tr>
+   <tr>
+    <td>DOT/BNB</td>
+    <td>0,01719/0,61 </br></td>
+<td></td>
+  </tr>
+    <tr>
+    <td>MATIC/USDT</td>
+    <td>0,8373/18.8</br>
+    0.7735/6.8</br></td>
+    <td></td>
+  </tr>
+    <tr>
+    <td>XRP/USDT</td>
+    <td>0,5792/24</br></td>
+    <td></td>
+  </tr>
+  
+</table>
+
+
+
+
+ <script src="script.js"></script>
+<script>
+   fetch('./slide.html').then(snap=>snap.text()). then (result =>{
+   slide.innerHTML= result;
+      })
+      </script>
+<!-- <script>
+   fetch('./header.html').then(snap=>snap.text()). then (result =>{
+   header.innerHTML= result;
+      })
+      </script>-->
+         <script>
+         fetch('./sidebar.html').then(snap=>snap.text()). then (result =>{
+   sidebar.innerHTML= result;
+      })
+     </script>
+     
+            <section id="sidebar"></section>
+          <!--<section id="header"></section>-->
+</body>
+</html>

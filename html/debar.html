@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+
+  <html lang="en">
+      <head>
+ <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="style.css">
+<link rel="stylesheet" type="text/image" href="style.image">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+     <!-- https://www.w3schools.com/w3css/tryit.asp?filename=tryw3css_sidebar_left_right&stacked=h -->
+</head>
+<style>
+  
+    
+
+ 
+  body {
+  
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 50%, #192233 20%, #000);
+  background-image: radial-gradient(circle at top right, rgb(36, 9, 119) 0%, rgb(36, 9, 119) 48%,rgb(72, 7, 149) 48%, rgb(72, 7, 149) 53%,rgb(109, 5, 178) 53%, rgb(109, 5, 178) 56%,rgb(145, 2, 208) 56%, rgb(145, 2, 208) 69%,rgb(181, 0, 237) 69%, rgb(181, 0, 237) 100%);
+}
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+
+       /*  #debar{
+        flout: fixed;
+        position: active;
+        top: 0;
+        left: 0;
+        width: 100%;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        animation: float 0.2s ease-in-out;
+        }*/
+               /*navbar*/
+/* .teal{
+       hight:30px;
+      }*/
+      
+      .sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+
+
+
+
+
+
+      
+      
+      
+      
+      
+      .tengah{
+        text-align: center;
+       background-color: #0080ff;
+        }
+        
+ #debar{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+        animation: float 0.2s ease-in-out;
+        }
+        
+       /*  #debar{
+        flout: fixed;
+        position: active;
+        top: 0;
+        left: 0;
+        width: 100%;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        animation: float 0.2s ease-in-out;
+        }*/
+      
+   
+   @media screen and (max-width: 968px) {
+      color:#0000ff;
+      width: 100%;
+      float: none;
+    hight: 30px;
+      margin-bottom: 10px;
+    
+  } 
+  
+  
+      .bd-placeholder-img {
+        font-size: 1.125rem;
+        text-anchor: middle;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        user-select: none;
+      }
+
+      @media (min-width: 1068px) {
+        .bd-placeholder-img-lg {
+          font-size: 3.5rem;
+        }
+      }
+
+      .b-example-divider {
+        height: 3rem;
+        background-color: rgba(0, 0, 0, .1);
+        border: solid rgba(0, 0, 0, .15);
+        border-width: 1px 0;
+        box-shadow: inset 0 .5em 1.5em rgba(0, 0, 0, .1), inset 0 .125em .5em rgba(0, 0, 0, .15);
+      }
+
+      .b-example-vr {
+        flex-shrink: 0;
+        width: 1.5rem;
+        height: 100vh;
+      }
+
+      .bi {
+        vertical-align: -.125em;
+        fill: currentColor;
+      }
+
+      .nav-scroller {
+        position: relative;
+        z-index: 2;
+        height: 2.75rem;
+        overflow-y: hidden;
+      }
+
+      .nav-scroller .nav {
+        display: flex;
+        flex-wrap: nowrap;
+        padding-bottom: 1rem;
+        margin-top: -1px;
+        overflow-x: auto;
+        text-align: center;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+      }
+  
+
+.ok{
+        background-color:#292929;
+        text-color: #000000;
+      }
+   
+      .tengah{
+        text-align: center;
+       padding: 20px;
+       background-color: #0080ff;
+        }
+
+   
+                /*grid-kontainer*/
+           /*     https://www.w3schools.com/css/tryit.asp?filename=trycss_atrule_supports   */
+.grid-container {
+  display: table;
+  padding: 0px;
+  
+}
+
+@supports (display: grid) {
+  .grid-container {
+    display: grid;
+    grid: auto;
+    grid-gap: 0px;
+    padding: 0px;
+    margin-top: 30px;
+  }
+}
+.grid-container > div {
+  margin-top: 26px;
+  text-align: center;
+  padding: 0px 0;
+  font-size: 30px;
+  height: 500px;
+  width: 100%;
+}
+
+      /*WhatsApp*/
+      .fixed-whatsapp {
+  position: fixed;
+  bottom: 50px;
+  right: 2px;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  z-index: 9999;
+  text-align: center;
+}
+
+.fixed-whatsapp:before {
+  content: "";
+  width: 50px;
+  height: 50px;
+  background-color: #00C853;
+  position: absolute;
+  border-radius: 100%;
+  box-shadow: 0 1px 1.5px 0 rgba(0, 0, 0, .12), 0 1px 1px 0 rgba(0, 0, 0, .24);
+  z-index: 1;
+  top: 0;
+  left: 0;
+}
+
+
+.fixed-whatsapp svg {
+  vertical-align: middle;
+  z-index: 2;
+  position: relative;
+}
+.fixed-whatsapp:after {
+  content: "Hai";
+  width: 100px;
+  padding: 5px 10px;
+  position: absolute;
+}
+ 
+
+
+ 
+
+
+.active, .dot:hover {
+background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+/* https://www.w3schools.com/howto/howto_js_search_menu.asp */
+/* Style the search box */
+#mySearch {
+  width: 100%;
+  font-size: 18px;
+  padding: 11px;
+  border: 1px solid #ddd;
+}
+
+/* Style the navigation menu */
+#myMenu {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Style the navigation links */
+#myMenu li a {
+  padding: 12px;
+  text-decoration: none;
+  color: black;
+  display: block
+}
+
+#myMenu li a:hover {
+  background-color: #eee;
+}
+
+
+/* Style the search box */
+#mySearch {
+  width: 100%;
+  font-size: 18px;
+  padding: 11px;
+  border: 1px solid #ddd;
+}
+
+/* Style the navigation menu */
+#myMenu {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Style the navigation links */
+#myMenu li a {
+  padding: 12px;
+  text-decoration: none;
+  color: black;
+  display: block
+}
+
+#myMenu li a:hover {
+  background-color: #eee;
+}
+
+
+/* Style the search box */
+#Search {
+  width: 100%;
+  font-size: 18px;
+  padding: 11px;
+  border: 1px solid #ddd;
+}
+
+/* Style the navigation menu */
+#Menu {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Style the navigation links */
+#Menu li a {
+  padding: 12px;
+  text-decoration: none;
+  color: black;
+  display: block
+  
+}
+
+#Menu li a:hover {
+  background-color: #eee;
+}
+
+ nav ul {
+  list-style: none;
+  margin: 0;
+  border: 3px solid green;
+  background-color: hsla(120,100%,50%,0.3);
+  padding: 0;
+}
+ /* nav li {
+  list-style: none;
+  margin: 2;
+  border: 3px solid green; 
+  background-color: ;
+  padding: 0;
+} */
+/* unvisited link */
+a:link {
+  color: #0000ff;
+}
+
+/* visited link */
+a:visited {
+  color: green;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+
+
+.button {
+  border: none; 
+  color: white;
+  padding: 12px 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 18px;
+  margin: 1px 1px;
+  cursor: pointer;
+}
+
+/* .button1 {background-color: #04AA6D;}  */
+
+span.sticky {
+  position: sticky;
+  top: 0;
+  height: 0px;
+  width: 100%;
+  padding: 5px;
+  text-align: center;
+  background-color: #0000;
+  padding-block: 80px;
+}
+
+</style>
+<body>
+   <div id="debar">
+    <!-- https://www.flickr.com/photos/148875960@N05/albums/ -->
+    <div class="w3-sidebar w3-bar-block w3-card w3-animate-left" style="display:none;left:0;" id="leftMenu">
+  <button onclick="closeLeftMenu()" class="w3-bar-item w3-button w3-large">Close &times;</button>
+   <!-- https://www.w3schools.com/howto/howto_js_search_menu.asp -->
+  <input type="text" id="Search" onkeyup="Function()" placeholder="Search.." title="Type in a category">
+ <ul id="Menu">
+   
+  <h1>SAHAM</h1>
+       <!-- 🎆♥️SAHAM' -->
+       
+        <li><a href="https://pixelfed.social/alexmunte01" class="w3-bar-item w3-button">pixelfed</a> </li>
+       <li><a href="https://www.idx.co.id/id/data-pasar/data-saham/daftar-saham-marjin/" class="w3-bar-item w3-button">Saham Marjin dan Short Selling</a> </li>
+  <li><a href="https://id.tradingview.com/markets/futures/quotes-all/" class="w3-bar-item w3-button">pasar berjangka</a></li>
+  <li><a href="https://neobdm.tech/accounts/login/?next=/payments/pending/" class="w3-bar-item w3-button">Neo bdm</a></li>
+  <li>  <a href="https://id.tradingview.com/markets/stocks-usa/sectorandindustry-sector/" class="w3-bar-item w3-button">sector & industri AS</a></li>
+  <li> <a href="https://id.tradingview.com/markets/stocks-indonesia/sectorandindustry-sector/" class="w3-bar-item w3-button">sektor & industri Indonesia</a></li>
+  <li> <a href="https://sahamidx.com/?view=Stock.Cash.Dividend&path=Stock" class="w3-bar-item w3-button">jadwal deviden</a></li>
+  <li><a href="https://m.id.investing.com/equities/" class="w3-bar-item w3-button">saham dunia</a></li>
+  <li> <a href="https://www.tradingview.com/screener" class="w3-bar-item w3-button">secreener</a></li>
+  <li><a href="https://id.tradingview.com/heatmap/stock/#%7B%22dataSource%22%3A%22NASDAQCOMPOSITE%22%2C%22blockColor%22%3A%22change%22%2C%22blockSize%22%3A%22market_cap_basic%22%2C%22grouping%22%3A%22sector%22%7D" class="w3-bar-item w3-button">Nasidaq composite</a></li>
+  <li> <a href="https://id.tradingview.com/markets/stocks-indonesia/earnings/" class="w3-bar-item w3-button">kalender pendapatan</a></li>
+  <li><a href="https://id.tradingeconomics.com/commodities" class="w3-bar-item w3-button">comodities</a></li>
+  <li><a href="https://www.minerba.esdm.go.id/harga_acuan        " class="w3-bar-item w3-button">comodities Indonesia</a></li>
+  <li><a href="https://id.tradingeconomics.com/singapore/stock-market" class="w3-bar-item w3-button">index Singapura</a></li>
+  <li><a href="https://www.aseanexchanges.org/" class="w3-bar-item w3-button">Asean exchange</a></li>
+  <h1>FOREX</h1>
+        
+   </ul>
+</div>
+
+
+
+<div class="w3-sidebar w3-bar-block w3-card w3-animate-right" style="display:none;right:0;" id="rightMenu">
+ <button onclick="closeRightMenu()" class="w3-bar-item w3-button w3-large">Close &times;</button>
+  <!-- https://www.w3schools.com/howto/howto_js_search_menu.asp -->
+  <input type="text" id="mySearch" onkeyup="myFunction()" placeholder="Search.." title="Type in a category">
+ <ul id="myMenu">
+   
+   
+   
+     <h1>FOREX</h1>
+    <li><a href="mata.html" class="w3-bar-item w3-button"> 💹💹💹💹</a></li>
+            
+  <div class="sidenav">
+  <button class="dropdown-btn">exchange
+    <i class="fa fa-caret-down"></i>
+  </button>
+  <div class="dropdown-container">
+    <a href="sekuritas.html">sekuritas bnb</a>
+    <a href="bybit.html">bybit</a>
+    <a href="bnb.html">BNB</a>
+    <a href="gbp4.html">gbp 4</a>
+    <a href="nzd4.html">nzd 4</a>
+    <a href="chf4.html">chf 4</a>
+    <a href="cad4.html">cad 4</a>
+    <a href="jpy4.html">jpy 4</a>
+  </div>
+  </div>
+   <li><a href="https://id.tradingview.com/markets/stocks-indonesia/sectorandindustry-sector/" class="w3-bar-item w3-button">sektor Indonesia</a></li>
+   <li> <a href="https://id.tradingview.com/markets/" class="w3-bar-item w3-button">pasar</a></li>
+   <h1>SAHAM</h1>
+   
+    <!-- ❤️SAHAM' -->
+    
+      <li><a href="indexworld.html" class="w3-bar-item w3-button">Index 🌍🌎🌏</a></li>
+    <li><a href="indexndx.html" class="w3-bar-item w3-button">index nasdaq🇺🇸</a></li>
+    <li><a href="dowjones.html" class="w3-bar-item w3-button">index dow jones🇺🇸</a></li>
+     <li><a href="index.html" class="w3-bar-item w3-button">index 🇮🇩</a></li>
+   <li><a href="margin.html" class="w3-bar-item w3-button">margin saham</a></li>
+   <li><a href="margin1.html" class="w3-bar-item w3-button">margin1 saham</a></li>
+    <li><a href="indexcoin.html" class="w3-bar-item w3-button">index CRYPTO</a></li>
+      <li><a href="sahamas.html" class="w3-bar-item w3-button">stock as</a></li>
+    <li><a href="https://id.tradingview.com/ideas/" class="w3-bar-item w3-button">ideas</a></li>
+    <li><a href="https://id.tradingview.com/ideas/trendanalysis/" class="w3-bar-item w3-button">analisis</a></li>
+      <li><a href="https://id.tradingview.com/ideas/editors-picks/" class="w3-bar-item w3-button">ide analisis</a></li>
+    
+   
+   <li><a href="pantau1.html" class="w3-bar-item w3-button">pantau US</a></li>
+   <li><a href="https://sahamee.com/stock-screener" class="w3-bar-item w3-button">sreener</a></li>
+    
+   <!-- ♥️index Indonesia -->
+   <li><a href="sahamkonglo.html" class="w3-bar-item w3-button">saham konglo</a></li>
+   <li><a href="kompas100.html" class="w3-bar-item w3-button">kompas100</a></li>
+   <li><a href="grade.html" class="w3-bar-item w3-button">grade</a></li>
+   <li><a href="note.html" class="w3-bar-item w3-button">note</a></li>
+   <li><a href="trans.html" class="w3-bar-item w3-button">trans</a></li>
+  <li><a href="noncyclicals.html" class="w3-bar-item w3-button">non cyclicals</a></li>
+   <li><a href="noncyclicals1.html" class="w3-bar-item w3-button">non cyclicals 1</a></li>
+  
+   <li><a href="deviden.html" class="w3-bar-item w3-button">idxdev</a></li>
+   <li><a href="Infobank.html" class="w3-bar-item w3-button">info bank </a></li>
+   <li><a href="Lq45.html" class="w3-bar-item w3-button">LQ45</a></li>
+   <li><a href="index30.html" class="w3-bar-item w3-button">LQ30</a></li>
+   <li><a href="idxv30.html" class="w3-bar-item w3-button">IDXv30</a></li>
+   <li><a href="idxcyclic.html" class="w3-bar-item w3-button">idxcyclic</a></li>
+   <li><a href="idxenergi.html" class="w3-bar-item w3-button">IDXenergi</a></li>
+   <li><a href="properti.html" class="w3-bar-item w3-button">properti</a></li>
+   <li><a href="cpo.html" class="w3-bar-item w3-button">cpo</a></li>
+   <li><a href="https://www.idx.co.id/id/perusahaan-tercatat/daftar-efek-pemantauan-khusus" class="w3-bar-item w3-button">pemantauan kusus</a></li>
+   <li> <a href="ndqritel.html" class="w3-bar-item w3-button">ritel</a></li>
+   <li> <a href="NG1.html" class="w3-bar-item w3-button">NG1</a></li>
+   <li> <a href="Nikel.html" class="w3-bar-item w3-button">NIKEL</a></li>
+   <li> <a href="NCF1.html" class="w3-bar-item w3-button">BATU BARA</a></li>
+  <!-- ♥️ saham US ♥️ -->
+  <li><a href="semikonduktor.html" class="w3-bar-item w3-button">semikonduktor</a></li>
+  <li><a href="oil.html" class="w3-bar-item w3-button">saham oil</a></li>
+   <li><a href="sse.html" class="w3-bar-item w3-button">idx SSE</a></li>
+   <li><a href="nasdaq.html" class="w3-bar-item w3-button">saham NDQ</a></li>
+   <li><a href="dji.html" class="w3-bar-item w3-button">saham DJI</a></li>
+   
+   <li><a href="ndqteknologi.html" class="w3-bar-item w3-button">teknologi</a></li>
+   <li><a href="comodity.html" class="w3-bar-item w3-button">comoditi</a></li>
+   <li><a href="https://app.koyfin.com/home" class="w3-bar-item w3-button">koyfin</a></li>
+   <li><a href="https://id.investing.com/indices/msci-indonesia-chart" class="w3-bar-item w3-button">msci Indonesia</a></li>
+ 
+ 
+
+        </ul>
+</div>
+ 
+ 
+<nav class="teal">
+  <button class="w3-button w3-teal w3-xlarge w3-left" onclick="openLeftMenu()">&#9776;</button>
+  <button class="w3-button w3-teal w3-xlarge w3-right" onclick="openRightMenu()">&#9776;</button>
+  <div class="tengah">
+    <!--<h1>My Page</h1>-->
+    <h1><a href="link.html">EXO</a></h1>
+    
+  </div>
+</nav>
+</div>
+     <script src="script.js"></script>
+     <script>
+     function myFunction() {
+  // Declare variables
+  var input, filter, ul, li, a, i;
+  input = document.getElementById("mySearch");
+  filter = input.value.toUpperCase();
+  ul = document.getElementById("myMenu");
+  li = ul.getElementsByTagName("li");
+
+  // Loop through all list items, and hide those who don't match the search query
+  for (i = 0; i < li.length; i++) {
+    a = li[i].getElementsByTagName("a")[0];
+    if (a.innerHTML.toUpperCase().indexOf(filter) > -1) {
+      li[i].style.display = "";
+    } else {
+      li[i].style.display = "none";
+    }
+  }
+}
+
+
+function Function() {
+  // Declare variables
+  var input, filter, ul, li, a, i;
+  input = document.getElementById("Search");
+  filter = input.value.toUpperCase();
+  ul = document.getElementById("Menu");
+  li = ul.getElementsByTagName("li");
+
+  // Loop through all list items, and hide those who don't match the search query
+  for (i = 0; i < li.length; i++) {
+    a = li[i].getElementsByTagName("a")[0];
+    if (a.innerHTML.toUpperCase().indexOf(filter) > -1) {
+      li[i].style.display = "";
+    } else {
+      li[i].style.display = "none";
+    }
+  }
+}
+     </script>
+</body>
+</html>

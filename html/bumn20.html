@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="in">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="style.css">
+<link rel="stylesheet" type="text/image" href="style.image">
+  <title>Judul halaman</title>
+</head>
+<body>
+    <div class ="slide">
+ <div class="slideshow-container">
+<div class="mySlides fade">
+  <a href="index30.html"> <img src="image/eko5.jpg" style="width:100%"></a>
+ 
+ 
+</div>
+
+<div class="mySlides fade">
+ <a href="index30.html"> <img src="image/eko3.jpg" style="width:100%"></a>
+ 
+ 
+</div>
+
+<div class="mySlides fade">
+ <a href="index30.html"> <img src="image/eko6.jpg" style="width:100%"></a>
+  
+ 
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+</div>
+</div>
+</div>
+   <p> menampilkan hide</p>
+    <p id="x" style="display:none">help me</p>
+    
+   <button type="button" onclick="document.getElementById('x').style.display='none'">show</button>
+     <button type="button" onclick="document.getElementById('x').style.display=''">hiden</button>
+    <button type="button"
+ <div class="grid-container">
+   <div class="grid-item">
+   
+  </div>
+  <div class="grid-item">
+    
+  </div>
+   <div class="grid-item">
+    
+  </div>
+  <div class="grid-item">
+    
+  </div>
+  <div class="grid-item">
+    
+  </div>
+  <div class="grid-item">
+    
+  </div>
+  <div class="grid-item">
+    
+  </div>
+  <div class="grid-item">
+    
+  </div>
+   <div class="grid-item">
+    
+  </div>
+  <div class="grid-item">
+    
+  </div>
+  <div class="grid-item">
+    
+  </div>
+<!--  <div class="grid-item">
+   <a href="penutup">penutup</a>
+    <a id="penutup">atas</a>
+  </div>
+  <div class="grid-item">
+    
+  </div>
+  <div class="grid-item">
+    
+  </div>
+  <a href="Top">atas</a>-->
+ </div>
+ 
+ 
+ <script src="https://widgets.coingecko.com/coingecko-coin-market-ticker-list-widget.js"></script>
+<coingecko-coin-market-ticker-list-widget  coin-id="bitcoin" currency="usd" locale="id"></coingecko-coin-market-ticker-list-widget>
+    <script src="script.js"></script>
+<script>
+   fetch('./slide.html').then(snap=>snap.text()). then (result =>{
+   slide.innerHTML= result;
+      })
+      </script>
+<!-- <script>
+   fetch('./header.html').then(snap=>snap.text()). then (result =>{
+   header.innerHTML= result;
+      })
+      </script>-->
+         <script>
+         fetch('./sidebar.html').then(snap=>snap.text()). then (result =>{
+   sidebar.innerHTML= result;
+      })
+     </script>
+     
+            <section id="sidebar"></section>
+          <!--<section id="header"></section>-->
+</body>
+</html>
